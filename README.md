@@ -1,6 +1,6 @@
 # Caleb Meadows
 
-I’m a medical student and AnKing maintainer. I build open-source Anki add-ons for everyday studying and contribute fixes to Anki.
+I’m a medical student and AnKing maintainer. I build open-source Anki add-ons for everyday studying and contribute fixes to [Anki](https://github.com/ankitects/anki).
 
 ## Anki add-ons
 
@@ -11,5 +11,3 @@ I’m a medical student and AnKing maintainer. I build open-source Anki add-ons 
 | [Progress Bar Reforged](https://github.com/caleblee789/Progress-Bar-Reforged) | Track review progress, remaining cards, and estimated finish time. | [AnkiWeb](https://ankiweb.net/shared/info/1511983907) |
 | [Anki Garden](https://github.com/caleblee789/Anki-Gardening) | Grow a garden as you review flashcards. | [AnkiWeb](https://ankiweb.net/shared/info/1888718775) |
 | [Bible Verse Displayer](https://github.com/caleblee789/Anki-BibleVerses) | Display a Bible verse on Anki’s home screen. | [AnkiWeb](https://ankiweb.net/shared/info/290511870) |
-
-I also contribute to [Anki](https://github.com/ankitects/anki)
