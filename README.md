@@ -12,4 +12,4 @@ I’m a medical student and AnKing maintainer. I build open-source Anki add-ons 
 | [Anki Garden](https://github.com/caleblee789/Anki-Gardening) | Grow a garden as you review flashcards. | [AnkiWeb](https://ankiweb.net/shared/info/1888718775) |
 | [Bible Verse Displayer](https://github.com/caleblee789/Anki-BibleVerses) | Display a Bible verse on Anki’s home screen. | [AnkiWeb](https://ankiweb.net/shared/info/290511870) |
 
-I also contribute to [Anki](https://github.com/ankitects/anki) and was credited in Anki 26.09 for reporting an editor security issue.
+I also contribute to [Anki](https://github.com/ankitects/anki)
